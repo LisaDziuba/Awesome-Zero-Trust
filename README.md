@@ -27,6 +27,7 @@
 
 ## Zero trust Workload Identity tools
 - [SPIRE](https://github.com/spiffe/spire) — An open-source implementation of the SPIFFE standards, SPIRE manages and issues workload identities for microservices, providing a framework for secure service-to-service communication through cryptographic identities.
+- [trstctl](https://github.com/ctlplne/trstctl) — Issues short-lived SPIFFE identities to workloads matched by Kubernetes namespace and service account.
 
 
 ## Zero trust Authentication tools
